@@ -1,0 +1,110 @@
+[
+    {
+        "name": "fuel",
+        "amount": 50000.0,
+        "category": "trip",
+        "date": "10-05-2026 19:58"
+    },
+    {
+        "name": "food",
+        "amount": 90000.0,
+        "category": "trip",
+        "date": "10-05-2026 19:59"
+    },
+    {
+        "name": "food",
+        "amount": 1111.0,
+        "category": "party",
+        "date": "10-05-2026 20:52"
+    },
+    {
+        "name": "mukul",
+        "amount": 9898.0,
+        "category": "medical",
+        "date": "10-05-2026 21:10"
+    },
+    {
+        "name": "kunal",
+        "amount": 4555.0,
+        "category": "medical",
+        "date": "10-05-2026 21:10"
+    },
+    {
+        "name": "ticket",
+        "amount": 521.0,
+        "category": "trip",
+        "date": "10-05-2026 21:10"
+    },
+    {
+        "name": "food",
+        "amount": 1000.0,
+        "category": "friends",
+        "date": "10-05-2026 21:11"
+    },
+    {
+        "name": "trip",
+        "amount": 666666.0,
+        "category": "friends",
+        "date": "10-05-2026 21:11"
+    },
+    {
+        "name": "rent",
+        "amount": 8787.0,
+        "category": "trip",
+        "date": "10-05-2026 21:12"
+    },
+    {
+        "name": "mummy",
+        "amount": 9999.0,
+        "category": "medical",
+        "date": "10-05-2026 21:12"
+    },
+    {
+        "name": "clothes",
+        "amount": 3500.0,
+        "category": "shopping",
+        "date": "10-05-2026 21:13"
+    },
+    {
+        "name": "clothes",
+        "amount": 8416.0,
+        "category": "gifts",
+        "date": "10-05-2026 21:14"
+    },
+    {
+        "name": "shoes",
+        "amount": 7456.0,
+        "category": "shopping",
+        "date": "10-05-2026 21:14"
+    },
+    {
+        "name": "wedding",
+        "amount": 999999.0,
+        "category": "gifts",
+        "date": "10-05-2026 21:14"
+    },
+    {
+        "name": "bill",
+        "amount": 10264.0,
+        "category": "medical",
+        "date": "10-05-2026 21:15"
+    },
+    {
+        "name": "job",
+        "amount": 8452.0,
+        "category": "party",
+        "date": "10-05-2026 21:16"
+    },
+    {
+        "name": "mukul",
+        "amount": 5555.0,
+        "category": "party",
+        "date": "10-05-2026 21:21"
+    },
+    {
+        "name": "fast food",
+        "amount": 2626.0,
+        "category": "party",
+        "date": "10-05-2026 22:11"
+    }
+]
